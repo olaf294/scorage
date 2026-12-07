@@ -1,0 +1,2 @@
+loot replace block 22380 -64 -910850 container.0 loot {type:generic,pools:[{entries:[{type:item,name:player_head,modifier:{type:fill_player_head,entity:this}}],rolls:1}]}
+data modify storage scorage:util name set from block 22380 -64 -910850 Items[{Slot:0b}].components.minecraft:profile.name

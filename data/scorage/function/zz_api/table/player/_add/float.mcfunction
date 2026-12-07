@@ -1,0 +1,2 @@
+# Float addition
+$data modify storage scorage:tables tables[{name:"$(table)"}].entries[{UUID:$(UUID)}].value set compute default float {type:add,inputs:[{type:storage,storage:"scorage:tables",path:'tables[{name:"$(name)"}].entries[{UUID:$(UUID)}].value'},{type:constant,value:$(value)}]}
